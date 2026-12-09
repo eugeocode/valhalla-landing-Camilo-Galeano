@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Valhalla: auditoría de calidad y seguridad de software para pymes latinoamericanas.">
+    <title>Valhalla | Auditoría de Calidad y Seguridad de Software</title>
+
+    <!-- Tipografía Inter desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="header" id="home">
+        <div class="container header-container">
+            <a href="#home" class="logo">Valhalla</a>
+
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación">
+            <label for="menu-toggle" class="menu-button" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#faq">Preguntas</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-container">
+                <h1 id="hero-title" class="hero-title">
+                    <span class="text-accent">Soluciones inteligentes para hacer crecer</span>
+                    tu negocio en línea
+                </h1>
+
+                <p class="hero-description">
+                    Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar
+                    software confiable.
+                </p>
+
+                <form class="subscribe-form" aria-label="Formulario de suscripción principal">
+                    <label for="hero-email" class="sr-only">Correo electrónico</label>
+                    <input type="email" id="hero-email" name="email" class="subscribe-input"
+                        placeholder="ejemplo@correo.com" required>
+                    <button type="submit" class="btn-primary">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-card">
+                    
+                    <div class="about-media">
+                        <img src="assets/img/persona.jpg" alt="Desarrollador analizando código en pantallas de trabajo">
+                    </div>
+
+                    
+                    <div class="about-content">
+                        <span class="section-tag">Nosotros</span>
+                        <h2 id="about-title" class="about-title">
+                            El mejor lugar para auditar tu software
+                        </h2>
+                        <p class="about-description">
+                            Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                            vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                            concretos para corregir.
+                        </p>
+                        <a href="#services" class="btn-primary about-link">Conoce más →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+    </footer>
+</body>
+
+</html>
