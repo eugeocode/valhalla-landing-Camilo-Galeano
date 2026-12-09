@@ -1,6 +1,6 @@
 # Documentación de uso de IA (Plus B) — Valhalla Landing Page
 
-Este documento registra los prompts principales utilizados como apoyo puntual durante el desarrollo de la landing page de **Valhalla**, aplicando técnicas estructuradas de *prompting* y validando cada fragmento antes de integrarlo al repositorio.
+Este documento registra los 5 prompts principales utilizados como apoyo puntual durante el desarrollo de la landing page de **Valhalla**, aplicando técnicas estructuradas de *prompting* y validando cada resultado antes de integrarlo al repositorio.
 
 ---
 
@@ -43,6 +43,7 @@ Este documento registra los prompts principales utilizados como apoyo puntual du
   - **Rol y contexto:** Maquetación creativa en HTML5 semántico y CSS puro respetando los textos oficiales y las restricciones de la prueba.
   - **Tarea:** Diseñar las tarjetas con avatares superpuestos y construir la lógica de navegación entre 3 grupos de 3 testimonios.
   - **Restricciones:** Cero JavaScript, uso obligatorio de `#testimonial-1`, `#testimonial-2` y `#testimonial-3`, textos únicos sin duplicados y diseño responsive.
+  - **Formato de salida:** Código separado para HTML y CSS con explicación técnica paso a paso.
 - **Resumen de lo que respondió la IA:** Generó las tarjetas semánticas con `<article>` y `<blockquote>`, aplicando `position: relative` en el contenedor de cada testimonio y `position: absolute; top: -2rem` en el avatar circular para hacerlo sobresalir. Como primera mecánica de carrusel propuso una pista horizontal con `overflow-x: auto`, `grid-auto-flow: column` y `scroll-snap-type: x mandatory`.
 - **Qué conservé o cambié y por qué:** Conservé el diseño visual de las tarjetas y el cambio de color al interactuar con `:hover`; sin embargo, tras probar la navegación horizontal en el navegador detecté un comportamiento inconsistente al alternar entre botones y replanteé el mecanismo en el siguiente prompt.
 
@@ -59,6 +60,21 @@ Este documento registra los prompts principales utilizados como apoyo puntual du
   - **Restricciones:** Mantener los enlaces `#testimonial-1`, `#testimonial-2` y `#testimonial-3`, cero JavaScript y transición suave entre grupos.
 - **Resumen de lo que respondió la IA:** Explicó que el desplazamiento nativo por anclas (`scroll-into-view`) calcula el movimiento de forma relativa a la posición previa, causando el desfase según el orden de clic. Propuso dividir los 9 testimonios en tres listas (`group-1`, `group-2` y `group-3`) precedidas por tres anclas ocultas fijas (`#testimonial-1`, `#testimonial-2`, `#testimonial-3`) posicionadas de forma absoluta arriba del contenedor, usando la pseudo-clase `:target` y el combinador de hermanos generales (`~`) para alternar `display: grid` y `display: none` con una animación suave (`@keyframes fadeInSlide`).
 - **Qué conservé o cambié y por qué:** Implementé esta arquitectura completa y comprobé en el navegador que pulsar `1`, `2` y `3` en cualquier orden muestra siempre los bloques exactos `[1, 2, 3]`, `[4, 5, 6]` y `[7, 8, 9]` sin saltos verticales.
+
+---
+
+## Prompt 5: Diseño visual invertido y progresivo para la sección de Precios (`#pricing` con Tailwind CSS v3)
+
+- **Objetivo:** Construir y estilizar la sección `#pricing` (Plus A) utilizando exclusivamente clases utilitarias de Tailwind CSS v3.4.17, invirtiendo el contraste de las tarjetas (fondos verdes progresivos con tipografía y botones en color oscuro `--color-on-accent`) y añadiendo detalles decorativos por nivel de plan.
+- **Prompt exacto:**
+  > "Para cerrar la sección `#pricing` usando únicamente clases de Tailwind CSS v3.4.17, quiero invertir los colores de las tarjetas: en lugar de tarjetas oscuras, quiero que las 3 tarjetas (Básico $40, Pro $70 destacado y Empresa $110) tengan fondos en tonos verdes y el texto y los botones en negro (`text-on-accent` / `bg-on-accent`), aplicando una progresión hacia un verde mucho más claro para el plan más caro, y añadiendo detalles decorativos con estrellitas según cada nivel de plan, manteniendo los 3 beneficios por plan y los enlaces hacia `#faq`."
+- **Técnica aplicada:**
+  - **Contexto:** Implementación del Plus A dentro de `index.html` con Tailwind CSS v3.4.17 previamente configurado con `preflight: false` y los tokens del sistema de diseño.
+  - **Tarea:** Maquetar una rejilla responsiva de 3 planes con escala progresiva de verde, contraste invertido y elementos decorativos de jerarquía visual.
+  - **Restricciones:** Uso exclusivo de clases utilitarias de Tailwind CSS v3 (incluyendo prefijos `sm:`, `md:`, `lg:`, `hover:` y `focus-visible:`), cero JavaScript y enlaces funcionales a `#faq`.
+  - **Formato de salida:** Bloque HTML semántico completo para `#pricing`.
+- **Resumen de lo que respondió la IA:** Generó la sección `#pricing` con una cuadrícula adaptable (`grid-cols-1 md:grid-cols-2 lg:grid-cols-3`), asignando tonos progresivos mediante valores arbitrarios y tokens extendidos (`bg-[#C4F06B]` para Básico, `bg-accent` `#D6F98A` con etiqueta *"Más popular"* para Pro y `bg-[#EBFFC2]` para Empresa), texto y botones oscuros (`text-on-accent` y `bg-on-accent`) para asegurar alto contraste, y estrellas decorativas (`★` y `✦` con `aria-hidden="true"` y `pointer-events-none`) escaladas por plan.
+- **Qué conservé o cambié y por qué:** Conservé la estructura completa y el contraste invertido porque resalta visualmente la sección de planes frente al fondo oscuro general (`#0D121C`) sin salir de las clases nativas de Tailwind CSS v3 ni afectar el CSS vanilla de las demás secciones.
 
 ---
 
