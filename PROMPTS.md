@@ -13,3 +13,15 @@
   - **Formato de salida:** Bloques de código independientes por archivo con comentarios breves por sección.
 - **Resumen de lo que respondió la IA:** Entregó la estructura de `:root` con todas las variables de color y radios, el reinicio básico con `box-sizing: border-box`, el patrón de menú móvil mediante `input[type="checkbox"]` + `label` con selector `~`, los estilos *mobile-first* del Hero y su formulario tipo píldora con validación visual `:invalid`, junto con la etiqueta `<script src="https://cdn.tailwindcss.com/3.4.17">` y su objeto `tailwind.config` con `corePlugins: { preflight: false }`.
 - **Qué conservé o cambié y por qué:** Conservé la arquitectura de variables en `:root`, la lógica del menú sin JavaScript y la configuración de Tailwind con `preflight: false` para que no reiniciara mis márgenes ni tipografías; ajusté manualmente los espaciados, tamaños de fuente y bordes en las siguientes secciones para que coincidieran mejor con la referencia visual del Anexo A y asegurar que pudiera explicar cada regla durante la defensa.
+
+## Prompt 2: Íconos SVG y diseño de la sección "Cómo funciona" (`#services`)
+
+- **Objetivo:** Obtener íconos SVG limpios en línea y una propuesta de diseño en CSS Grid para la sección `#services` ("Cómo funciona"), manteniendo todo el bloque centrado en la pantalla pero con la lectura alineada a la izquierda.
+- **Prompt exacto:**
+  > "Ya tengo el HTML básico de la sección `#services` con los textos de Publicación, Analítica y Acompañamiento. Necesito inspiración para darle estilo en CSS Grid: quiero que el bloque quede centrado en la página pero con los textos alineados hacia la izquierda, dividido en dos columnas en escritorio y una en móvil, siguiendo los tokens de color (`--color-accent` y `--color-muted`). Además, dame tres íconos SVG libres y sencillos en línea (estilo Lucide) para cada servicio sin usar librerías externas."
+- **Técnica aplicada:**
+  - **Contexto:** Estructura HTML previa de la sección `#services` dentro de una landing page sin JavaScript.
+  - **Tarea:** Maquetar la distribución con CSS Grid y generar tres íconos SVG ligeros en línea.
+  - **Restricciones:** Sin librerías de íconos externas, uso obligatorio de las variables CSS del sistema de diseño y diseño *mobile-first*.
+- **Resumen de lo que respondió la IA:** Propuso un contenedor interno centrado (`max-width: 960px; margin: 0 auto`) con `text-align: left`, una rejilla de una columna en móvil y dos en escritorio (`1fr 1fr`), junto con tres íconos SVG en línea dentro de círculos con fondo `--color-accent` (`#D6F98A`) y ajustó la jerarquía semántica usando `<h2>` para el título de la sección y `<h3>` para cada servicio.
+- **Qué conservé o cambié y por qué:** Conservé los tres SVG en línea (evitando dependencias externas y asegurando que hereden `currentColor`), la rejilla de dos columnas y la mejora semántica de los encabezados `<h2>` y `<h3>`; revisé que los atributos `aria-hidden="true"` estuvieran presentes en los íconos decorativos para mantener la accesibilidad.
