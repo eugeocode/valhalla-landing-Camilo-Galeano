@@ -13,7 +13,7 @@ Landing page desarrollada para **Valhalla**, una startup de Medellín especializ
 
 > - **Vista móvil (`375 px`):** `![Vista móvil 375px](assets/img/Valhalla-375.png)`
 > - **Vista escritorio (`1440 px`):** `![Vista escritorio 1440px](assets/img/valhalla-1445.png)`
-> - **Validación W3C Markup Validation Service:** `![Validación W3C](assets/img/captura-w3c.png)`
+> - **Validación W3C Markup Validation Service:** `![Validación W3C](assets/img/w3c.png)`
 
 ---
 
