@@ -65,6 +65,7 @@
                 </form>
             </div>
         </section>
+
         <section class="about" id="about" aria-labelledby="about-title">
             <div class="container">
                 <div class="about-card">
@@ -214,6 +215,168 @@
                 </div>
             </div>
         </section>
+
+        <!-- Sección Testimonios (Carrusel de 9 tarjetas en 3 grupos de 3 sin JS) -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="testimonials-header">
+          <div>
+            <span class="section-tag">Testimonios</span>
+            <h2 id="testimonials-title" class="testimonials-title">
+              Lo que dicen nuestros clientes
+            </h2>
+          </div>
+
+          <!-- 3 indicadores circulares que centran los bloques [1-2-3], [4-5-6] y [7-8-9] -->
+          <nav class="testimonials-controls" aria-label="Selector de grupo de testimonios">
+            <a href="#testimonial-1" class="carousel-dot" aria-label="Ver grupo 1 de testimonios">1</a>
+            <a href="#testimonial-2" class="carousel-dot" aria-label="Ver grupo 2 de testimonios">2</a>
+            <a href="#testimonial-3" class="carousel-dot" aria-label="Ver grupo 3 de testimonios">3</a>
+          </nav>
+        </div>
+
+        <!-- Pista del carrusel: 9 tarjetas en fila -->
+        <ul class="testimonials-list">
+          <!-- GRUPO 1: Tarjetas 1, 2 (centro: #testimonial-1) y 3 -->
+          <li class="testimonial-item" id="testimonial-1">
+            <img
+              src="assets/img/business-women.jpg"
+              alt="Retrato de Amelia Ortiz"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Amelia Ortiz</h3>
+              <p class="testimonial-role">Gerente general</p>
+              <blockquote class="testimonial-quote">
+                "Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."
+              </blockquote>
+            </article>
+          </li>
+
+          <li class="testimonial-item">
+            <img
+              src="assets/img/mostacho-guy.jpg"
+              alt="Retrato de Jacobo Restrepo"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Jacobo Restrepo</h3>
+              <p class="testimonial-role">CTO</p>
+              <blockquote class="testimonial-quote">
+                "Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."
+              </blockquote>
+            </article>
+          </li>
+
+          <li class="testimonial-item">
+            <img
+              src="assets/img/smiling-woman.jpg"
+              alt="Retrato de Mariana Quintero"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Mariana Quintero</h3>
+              <p class="testimonial-role">Líder de producto</p>
+              <blockquote class="testimonial-quote">
+                "Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."
+              </blockquote>
+            </article>
+          </li>
+
+          <!-- GRUPO 2: Tarjetas 4, 5 (centro: #testimonial-2) y 6 -->
+          <li class="testimonial-item" id="testimonial-2">
+            <img
+              src="assets/img/normal-guy.jpg"
+              alt="Retrato de Andrés Vélez"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Andrés Vélez</h3>
+              <p class="testimonial-role">Arquitecto de software</p>
+              <blockquote class="testimonial-quote">
+                "Reducimos la deuda técnica de nuestro backend antes de escalar a tres países nuevos."
+              </blockquote>
+            </article>
+          </li>
+
+          <li class="testimonial-item">
+            <img
+              src="assets/img/bald-guy.jpg"
+              alt="Retrato de Mateo Arango"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Mateo Arango</h3>
+              <p class="testimonial-role">Director de ingeniería</p>
+              <blockquote class="testimonial-quote">
+                "Las recomendaciones prácticas nos ahorraron semanas de refactorización y cerraron brechas críticas."
+              </blockquote>
+            </article>
+          </li>
+
+          <li class="testimonial-item">
+            <img
+              src="assets/img/mujer_asiatica_guapa.jpg"
+              alt="Retrato de Valeria Ríos"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Valeria Ríos</h3>
+              <p class="testimonial-role">Fundadora de FinTech</p>
+              <blockquote class="testimonial-quote">
+                "Nuestros clientes empresariales aprobaron la auditoría de seguridad a la primera gracias a Valhalla."
+              </blockquote>
+            </article>
+          </li>
+
+          <!-- GRUPO 3: Tarjetas 7, 8 (centro: #testimonial-3) y 9 -->
+          <li class="testimonial-item" id="testimonial-3">
+            <img
+              src="assets/img/mujer-pelo-pintado.jpg"
+              alt="Retrato de Sofía Mendoza"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Sofía Mendoza</h3>
+              <p class="testimonial-role">Directora de operaciones</p>
+              <blockquote class="testimonial-quote">
+                "Automatizamos las validaciones previas a cada despliegue y bajamos los fallos en producción a cero."
+              </blockquote>
+            </article>
+          </li>
+
+          <li class="testimonial-item">
+            <img
+              src="assets/img/daniel-cara.jpg"
+              alt="Retrato de Daniel Cardona"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Daniel Cardona</h3>
+              <p class="testimonial-role">Tech Lead</p>
+              <blockquote class="testimonial-quote">
+                "El acompañamiento con el auditor asignado nos dio criterios claros para mejorar nuestras pruebas."
+              </blockquote>
+            </article>
+          </li>
+
+          <li class="testimonial-item">
+            <img
+              src="assets/img/mujer-nombre-prohibido.jpg"
+              alt="Retrato de Laura Castaño"
+              class="testimonial-avatar"
+            >
+            <article class="testimonial-card">
+              <h3 class="testimonial-author">Laura Castaño</h3>
+              <p class="testimonial-role">Gerente de TI</p>
+              <blockquote class="testimonial-quote">
+                "Con un solo diagnóstico entendimos qué módulos priorizar sin frenar las entregas del trimestre."
+              </blockquote>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
     </main>
 
 
